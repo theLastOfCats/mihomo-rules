@@ -65,7 +65,6 @@ payload:
 - +.api.senkuro.me
 - +.api.shngm.io
 - +.api.th18.app
-- +.api.voratoon.com
 - +.apollcomics.es
 - +.appswat.com
 - +.aquareader.org
@@ -99,6 +98,7 @@ payload:
 - +.asurascans.us
 - +.atemporal.cloud
 - +.athenamanga.com
+- +.athreascans.com
 - +.atsu.moe
 - +.ayatoon.com
 - +.azcomix.me
@@ -360,6 +360,7 @@ payload:
 - +.hentailib.me
 - +.hentaimanga.me
 - +.hentainexus.com
+- +.hentaipaw.com
 - +.hentairead.com
 - +.hentaireader.org
 - +.hentairox.com
@@ -437,12 +438,13 @@ payload:
 - +.jpmangas.xyz
 - +.jumpg-webapi.tokyo-cdn.com
 - +.kabusmanga.com
-- +.kagane.org
+- +.kagane.moe
 - +.kaijuno8.fr
 - +.kakuseiproject.com
 - +.kalango.org
 - +.kaliscan.io
 - +.kanzenin.info
+- +.kappabeast.com
 - +.katakomik.my.id
 - +.kedi.to
 - +.kenhuav2scan.com
@@ -458,6 +460,7 @@ payload:
 - +.klz9.com
 - +.kombatch.cc
 - +.komiic.com
+- +.komikapk.app
 - +.komikav.net
 - +.komikdewasa.art
 - +.komikges.my.id
@@ -506,9 +509,9 @@ payload:
 - +.leitor.borutoexplorer.com.br
 - +.leitor.kamisama.com.br
 - +.leitordemanga.com
-- +.lekmanga.com
 - +.lekmanga.net
-- +.lekmanga.org
+- +.lekmanga.online
+- +.lekmanga.site
 - +.lelmanga.com
 - +.lelscanfr.com
 - +.lepoytl.cloud
@@ -523,7 +526,6 @@ payload:
 - +.lichmangas.com
 - +.like-manga.net
 - +.likemanga.in
-- +.likemanga.ink
 - +.lilymanga.net
 - +.lilyumfansub.com.tr
 - +.limboscan.com.br
@@ -559,12 +561,14 @@ payload:
 - +.maid.my.id
 - +.maidsecret.com
 - +.makimaaaaa.com
+- +.mancover.xyz
 - +.manga-1001.com
 - +.manga-ai-land.blogspot.com
 - +.manga-ay.com
 - +.manga-chan.me
 - +.manga-lc.net
 - +.manga-leko.org
+- +.manga-leko.site
 - +.manga-lionz.com
 - +.manga-mana.com
 - +.manga-mate.org
@@ -638,6 +642,7 @@ payload:
 - +.mangagojo18.com
 - +.mangahaus.com
 - +.mangahentai.me
+- +.mangahere.cc
 - +.mangaholic.org
 - +.mangahona.pl
 - +.mangahub.fr
@@ -666,6 +671,7 @@ payload:
 - +.mangaleveling.com
 - +.mangalib.me
 - +.mangalib.org
+- +.mangalik.net
 - +.mangalivre.net
 - +.mangalivre.tv
 - +.mangamammy.ru
@@ -806,6 +812,8 @@ payload:
 - +.manhwamanhua.com
 - +.manhwanew.com
 - +.manhwaraw.com
+- +.manhwaread.com
+- +.manhwaread.org
 - +.manhwas.es
 - +.manhwas.men
 - +.manhwasco.net
@@ -830,6 +838,7 @@ payload:
 - +.mgeko.cc
 - +.mgeko.com
 - +.mgjinx.com
+- +.mgread.io
 - +.mhscans.mundoalterno.org
 - +.mi2manga.lat
 - +.mihentai.com
@@ -922,6 +931,7 @@ payload:
 - +.olaoe.cyou
 - +.olympusbiblioteca.com
 - +.olympustaff.com
+- +.olympusxyz.com
 - +.olyteconscans.xyz
 - +.omegascans.org
 - +.onepieceex.net
@@ -1053,6 +1063,7 @@ payload:
 - +.sadscans.com
 - +.sakamotodays.fr
 - +.samuraiscan.com
+- +.sanascans.com
 - +.sapphirescan.com
 - +.sarcasmscans.com
 - +.sasangeyou.net
@@ -1180,6 +1191,7 @@ payload:
 - +.toonily.me
 - +.toonitube.com
 - +.toonizy.com
+- +.toonkotsu.com
 - +.toontop.io
 - +.topcomicporno.net
 - +.topreadmanhwa.com
@@ -1205,6 +1217,8 @@ payload:
 - +.tumanhwas.club
 - +.tumanhwas.com
 - +.tuttoanimemanga.net
+- +.twokinds.keenspot.com
+- +.twokinds.ru
 - +.tyrantscans.com
 - +.ulascomic01.xyz
 - +.umimanga.com
@@ -1216,16 +1230,14 @@ payload:
 - +.v1.hentailib.org
 - +.v1.holotoon.site
 - +.v1.soulscans.org
-- +.v1.westmanga.cc
+- +.v1.westmanga.my
+- +.v1.westmanga.top
 - +.v2.comiz.net
 - +.v2.slashlib.me
 - +.v2.softdevices.my.id
 - +.v3.comicaso.pro
 - +.v4.luvyaa.co
 - +.v6.kiryuu.to
-- +.v6.voratoon.com
-- +.v7.voratoon.com
-- +.v8.voratoon.com
 - +.valkyriescan.com
 - +.varnascan.xyz
 - +.vercomicsporno.com
@@ -1247,6 +1259,7 @@ payload:
 - +.vivicomi8.info
 - +.viyafansub.com
 - +.voidscans.co
+- +.voratoon.co
 - +.vortexscans.org
 - +.vrnoin.site
 - +.vymanga.net
@@ -1259,6 +1272,7 @@ payload:
 - +.wcloud.site
 - +.web.usagi.one
 - +.webdexscans.com
+- +.webnex.cc
 - +.webtoon-phinf.pstatic.net
 - +.webtoon.uk
 - +.webtoon.xyz

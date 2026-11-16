@@ -82,7 +82,7 @@ payload:
 - +.armoniscans.net
 - +.artessupremas.com
 - +.arthurscan.xyz
-- +.arvencomics.com
+- +.arvenscans.net
 - +.aryascans.com
 - +.ascalonscans.com
 - +.asemifansub.com
@@ -114,7 +114,6 @@ payload:
 - +.baozimh.com
 - +.barmanga.com
 - +.batcave.biz
-- +.beehentai.com
 - +.begatranslation.com
 - +.beinmanga.com
 - +.bentomanga.com
@@ -173,12 +172,11 @@ payload:
 - +.comicarab.com
 - +.comick.art
 - +.comick.live
-- +.comicpark.org
-- +.comicpark.to
 - +.comicsvalley.com
 - +.comik.to
 - +.comikuro.to
 - +.comix.to
+- +.comizy.io
 - +.constellarcomic.com
 - +.copypastescan.xyz
 - +.cosmic-scans.com
@@ -227,7 +225,6 @@ payload:
 - +.doujinza.com
 - +.dragon-manga.com
 - +.dragontea.ink
-- +.dragontranslation.net
 - +.dragontranslation.org
 - +.drakecomic.org
 - +.drstone.fr
@@ -307,7 +304,6 @@ payload:
 - +.gedecomix.com
 - +.gekkou.site
 - +.genzupdates.com
-- +.ghostfansub.co
 - +.ghostscan.xyz
 - +.gistamishousefansub.blogspot.com
 - +.global.apis.naver.com
@@ -391,6 +387,7 @@ payload:
 - +.hitomi.la
 - +.hivetoon.com
 - +.hivetoons.org
+- +.hizomanga.net
 - +.hni-scantrad.net
 - +.hoifansub.com
 - +.holoearth.com
@@ -403,7 +400,6 @@ payload:
 - +.id.mgkomik.cc
 - +.id.ngomik.cloud
 - +.id.shinigami.asia
-- +.ikiru.one
 - +.illusionscan.com
 - +.image.komik.im
 - +.image.softkomik.com
@@ -413,7 +409,6 @@ payload:
 - +.img.soulscans.org
 - +.imgx.mghcdn.com
 - +.imhentai.xxx
-- +.immortalupdates.com
 - +.imparatormanga.com
 - +.imperiomanhua.com
 - +.imperioscans.com.br
@@ -455,7 +450,7 @@ payload:
 - +.kissmanga.in
 - +.kiutaku.com
 - +.kizoy.serv00.net
-- +.klikmanga.com
+- +.klikmanga.org
 - +.klmanhua.blogspot.com
 - +.klz9.com
 - +.kombatch.cc
@@ -590,7 +585,6 @@ payload:
 - +.manga18.club
 - +.manga18.xyz
 - +.manga18fx.com
-- +.manga18h.xyz
 - +.manga18x.net
 - +.manga1k.com
 - +.manga1st.online
@@ -603,7 +597,6 @@ payload:
 - +.mangabats.com
 - +.mangabob.com
 - +.mangabr.net
-- +.mangabuddy.com
 - +.mangabuff.ru
 - +.mangacim.com.tr
 - +.mangacix.com
@@ -611,7 +604,6 @@ payload:
 - +.mangacrab.org
 - +.mangacrazy.net
 - +.mangacultivator.com
-- +.mangacute.com
 - +.mangadass.com
 - +.mangadeemak.com
 - +.mangadenizi.net
@@ -634,7 +626,6 @@ payload:
 - +.mangafr.org
 - +.mangafreak.me
 - +.mangageko.com
-- +.mangagezgini.site
 - +.mangagezginim.com
 - +.mangagg.com
 - +.mangago.me
@@ -677,7 +668,6 @@ payload:
 - +.mangamammy.ru
 - +.mangamaniacs.org
 - +.mangamoins.com
-- +.mangamonk.com
 - +.mangamori.dev
 - +.mangamukai.com
 - +.mangananquim.site
@@ -696,16 +686,10 @@ payload:
 - +.mangaowl.to
 - +.mangaowlnet.com
 - +.mangaowlyaoi.com
-- +.mangapark.com
-- +.mangapark.io
-- +.mangapark.me
-- +.mangapark.net
-- +.mangapark.org
-- +.mangapark.to
+- +.mangapark.tv
 - +.mangapeak.org
 - +.mangapill.com
 - +.mangaplus.shueisha.co.jp
-- +.mangapuma.com
 - +.mangapure.net
 - +.mangaqueen.com
 - +.mangaraw.best
@@ -744,12 +728,13 @@ payload:
 - +.mangatx.gg
 - +.mangatyrant.com
 - +.mangaus.xyz
+- +.mangavyvy.com
+- +.mangavyvy.net
 - +.mangaweebs.in
 - +.mangaworld.mx
 - +.mangaworldadult.net
 - +.mangawow.org
 - +.mangawt.com
-- +.mangaxyz.com
 - +.mangayaro.id
 - +.mangayy.org
 - +.mangazavr.ru
@@ -839,7 +824,7 @@ payload:
 - +.mgeko.com
 - +.mgjinx.com
 - +.mgread.io
-- +.mhscans.mundoalterno.org
+- +.mhscans.com
 - +.mi2manga.lat
 - +.mihentai.com
 - +.mikoroku.com
@@ -861,7 +846,6 @@ payload:
 - +.moonloversscan.com.br
 - +.moonwitchscan.com.br
 - +.mortalsgroove.com
-- +.mpark.to
 - +.mrbenne.com
 - +.msypublisher.com
 - +.mugimanga.com
@@ -883,7 +867,6 @@ payload:
 - +.nekoscans.org
 - +.nelomanga.com
 - +.neroxus.com.br
-- +.nettruyen1905.com
 - +.nettruyenar.com
 - +.nettruyenhe.com
 - +.nettruyenvia.com
@@ -954,9 +937,6 @@ payload:
 - +.papscan.com
 - +.paragonscans.com
 - +.paritehaber.com
-- +.parkmanga.com
-- +.parkmanga.net
-- +.parkmanga.org
 - +.passamaoscan.com
 - +.patimanga.com
 - +.pawmanga.com
@@ -1031,8 +1011,6 @@ payload:
 - +.readfreecomics.com
 - +.readhunters.xyz
 - +.readmanhua.net
-- +.readpark.net
-- +.readpark.org
 - +.reaper-scans.com
 - +.reaper-scans.fr
 - +.reaperscans.com
@@ -1188,8 +1166,6 @@ payload:
 - +.toongod.org
 - +.toonhunter.com
 - +.toonily.com
-- +.toonily.me
-- +.toonitube.com
 - +.toonizy.com
 - +.toonkotsu.com
 - +.toontop.io
@@ -1262,8 +1238,6 @@ payload:
 - +.voratoon.co
 - +.vortexscans.org
 - +.vrnoin.site
-- +.vymanga.net
-- +.vyvymanga.org
 - +.w.mangairo.com
 - +.walpurgiscan.it
 - +.wamanga.ru
@@ -1278,7 +1252,6 @@ payload:
 - +.webtoon.xyz
 - +.webtoonempire-bl.com
 - +.webtoonhatti.club
-- +.webtoonhatti.me
 - +.webtoons.com
 - +.webtoonscan.com
 - +.webtoontr.net
@@ -1301,11 +1274,8 @@ payload:
 - +.x-manga.org
 - +.x.henchan.pro
 - +.x5.h-chan.me
+- +.xbato.co.uk
 - +.xcalibrscans.com
-- +.xcat.io
-- +.xcat.la
-- +.xcat.si
-- +.xcat.tv
 - +.xcomic.me
 - +.xcomic.net
 - +.xiutaku.com

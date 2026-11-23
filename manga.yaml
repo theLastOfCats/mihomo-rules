@@ -51,7 +51,6 @@ payload:
 - +.anteikuscan.fr
 - +.anzmangashd.com
 - +.apenasmaisumyaoi.com
-- +.api.ainzscans01.com
 - +.api.cdnlibs.org
 - +.api.comicaso.pro
 - +.api.comick.dev
@@ -63,7 +62,7 @@ payload:
 - +.api.ryukomik.web.id
 - +.api.schale.network
 - +.api.senkuro.me
-- +.api.shngm.io
+- +.api.shinigami.io
 - +.api.th18.app
 - +.apollcomics.es
 - +.appswat.com
@@ -104,6 +103,7 @@ payload:
 - +.azcomix.me
 - +.azorafly.com
 - +.b.nude-moon.fun
+- +.b.zazaza.me
 - +.babelwuxia.com
 - +.bacakomik.my
 - +.bakaman.net
@@ -151,6 +151,7 @@ payload:
 - +.cd1.softkomik.online
 - +.cdn.imperiodabritannia.net
 - +.cdn.mediocretoons.site
+- +.cdn.shinigami.gg
 - +.cdn.sussytoons.site
 - +.cdn1.softkomik.online
 - +.cdncid.csmcscns.id
@@ -167,6 +168,7 @@ payload:
 - +.coffeemanga.io
 - +.coloredmanga.net
 - +.com-x.life
+- +.comic.naver.com
 - +.comic1000.com
 - +.comic21.me
 - +.comicarab.com
@@ -226,6 +228,7 @@ payload:
 - +.dragon-manga.com
 - +.dragontea.ink
 - +.dragontranslation.org
+- +.drakecomic.net
 - +.drakecomic.org
 - +.drstone.fr
 - +.dtupscan.com
@@ -397,16 +400,14 @@ payload:
 - +.hunlight.com
 - +.hunterxhunterscan.com
 - +.ichiromanga.my.id
-- +.id.mgkomik.cc
 - +.id.ngomik.cloud
-- +.id.shinigami.asia
 - +.illusionscan.com
+- +.image-comic.pstatic.net
 - +.image.komik.im
 - +.image.softkomik.com
 - +.image3.shopotaku.net
 - +.imagepi.otakuscan.net
 - +.img.softdevices.my.id
-- +.img.soulscans.org
 - +.imgx.mghcdn.com
 - +.imhentai.xxx
 - +.imparatormanga.com
@@ -731,8 +732,8 @@ payload:
 - +.mangavyvy.com
 - +.mangavyvy.net
 - +.mangaweebs.in
-- +.mangaworld.mx
-- +.mangaworldadult.net
+- +.mangaworld.me
+- +.mangaworldadult.org
 - +.mangawow.org
 - +.mangawt.com
 - +.mangayaro.id
@@ -1035,6 +1036,7 @@ payload:
 - +.rx.rzyn.net
 - +.ryukomik.my.id
 - +.ryzukomik.my.id
+- +.s1.shinigami.mx
 - +.s15.weebdex.net
 - +.s2manga.io
 - +.s2read.com
@@ -1080,6 +1082,7 @@ payload:
 - +.shadowceviri.blogspot.com
 - +.shadowmangas.com
 - +.shadowxmanga.com
+- +.shared-comic.pstatic.net
 - +.sheakomik.com
 - +.shibamanga.com
 - +.shijiescans.com
@@ -1114,7 +1117,6 @@ payload:
 - +.stellarsaber.pro
 - +.stickhorse.cl
 - +.stonescape.xyz
-- +.storage.shngm.id
 - +.strayfansub.com
 - +.summanga.com
 - +.summertoon.co
@@ -1202,15 +1204,15 @@ payload:
 - +.utoon.net
 - +.uzaymangacdn3.efsaneler.can.re
 - +.v.recipes
-- +.v1.ainzscans01.com
 - +.v1.hentailib.org
 - +.v1.holotoon.site
-- +.v1.soulscans.org
+- +.v1.soulscans.asia
 - +.v1.westmanga.my
 - +.v1.westmanga.top
 - +.v2.comiz.net
 - +.v2.slashlib.me
 - +.v2.softdevices.my.id
+- +.v3.ainzscans01.com
 - +.v3.comicaso.pro
 - +.v4.luvyaa.co
 - +.v6.kiryuu.to
@@ -1245,6 +1247,8 @@ payload:
 - +.waveteamy.com
 - +.wcloud.site
 - +.web.usagi.one
+- +.web1.mgkomik.cc
+- +.web2.mgkomik.cc
 - +.webdexscans.com
 - +.webnex.cc
 - +.webtoon-phinf.pstatic.net

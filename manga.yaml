@@ -4,7 +4,6 @@ payload:
 - +.02.cosmicscans.to
 - +.02.hwago.xyz
 - +.03.lumosgg.com
-- +.09.ikiru.wtf
 - +.18.kiara.cool
 - +.18porncomic.com
 - +.1manhwa.com
@@ -66,7 +65,7 @@ payload:
 - +.api.th18.app
 - +.apollcomics.es
 - +.appswat.com
-- +.aquareader.org
+- +.aquamanga.io
 - +.aquascans.com
 - +.ar.kenmanga.com
 - +.arabsdoujin.online
@@ -148,12 +147,10 @@ payload:
 - +.cat-300.com
 - +.catharsisfantasy.com
 - +.catharsisworld.dig-it.info
-- +.cd1.softkomik.online
 - +.cdn.imperiodabritannia.net
 - +.cdn.mediocretoons.site
 - +.cdn.shinigami.gg
 - +.cdn.sussytoons.site
-- +.cdn1.softkomik.online
 - +.cdncid.csmcscns.id
 - +.cerise.leitorweb.com
 - +.cgbum.com
@@ -264,7 +261,6 @@ payload:
 - +.evilflowers.com
 - +.exhentai.org
 - +.ezmanga.org
-- +.f1.softkomik.com
 - +.factmanga.com
 - +.fairydream.com.br
 - +.fakku.cc
@@ -401,13 +397,13 @@ payload:
 - +.hunterxhunterscan.com
 - +.ichiromanga.my.id
 - +.id.ngomik.cloud
+- +.ikiru.id
+- +.ikiru.wtf
 - +.illusionscan.com
 - +.image-comic.pstatic.net
 - +.image.komik.im
-- +.image.softkomik.com
 - +.image3.shopotaku.net
 - +.imagepi.otakuscan.net
-- +.img.softdevices.my.id
 - +.imgx.mghcdn.com
 - +.imhentai.xxx
 - +.imparatormanga.com
@@ -535,7 +531,7 @@ payload:
 - +.lolicon.mobi
 - +.loner-tl.blogspot.com
 - +.lscomic.com
-- +.luacomic.com
+- +.luacomic.org
 - +.luascans.com
 - +.luffymanga.com
 - +.lugnica-scans.com
@@ -1108,7 +1104,8 @@ payload:
 - +.snscoeurturkey.blogspot.com
 - +.so-manga.com
 - +.sobatmanku19.cab
-- +.softkomik.co
+- +.softkomik.app
+- +.softkomik.online
 - +.solarmtl.com
 - +.solooscan.blogspot.com
 - +.spiderscans.xyz
@@ -1211,7 +1208,7 @@ payload:
 - +.v1.westmanga.top
 - +.v2.comiz.net
 - +.v2.slashlib.me
-- +.v2.softdevices.my.id
+- +.v2.softkomik.org
 - +.v3.ainzscans01.com
 - +.v3.comicaso.pro
 - +.v4.luvyaa.co

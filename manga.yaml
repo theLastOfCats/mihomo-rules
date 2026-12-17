@@ -6,7 +6,6 @@ payload:
 - +.03.lumosgg.com
 - +.18.kiara.cool
 - +.18porncomic.com
-- +.1lib.sk
 - +.1manhwa.com
 - +.1stkissmanga.mom
 - +.1stkissmanga.org
@@ -47,10 +46,6 @@ payload:
 - +.anisamanga.com
 - +.anisascans.in
 - +.aniverse.fr
-- +.annas-archive.gd
-- +.annas-archive.gl
-- +.annas-archive.org
-- +.annas-archive.pk
 - +.anshscans.org
 - +.anteikuscan.fr
 - +.anzmangashd.com
@@ -58,7 +53,6 @@ payload:
 - +.api.cdnlibs.org
 - +.api.comicaso.pro
 - +.api.comick.dev
-- +.api.imperiodabritannia.net
 - +.api.mediocretoons.site
 - +.api.mghcdn.com
 - +.api.mkissa.net
@@ -74,6 +68,7 @@ payload:
 - +.aquascans.com
 - +.ar.kenmanga.com
 - +.arabsdoujin.online
+- +.arabshentai.com
 - +.arabtoons.net
 - +.araznovel.com
 - +.arc-relight.com
@@ -152,7 +147,6 @@ payload:
 - +.cat-300.com
 - +.catharsisfantasy.com
 - +.catharsisworld.dig-it.info
-- +.cdn.imperiodabritannia.net
 - +.cdn.mediocretoons.site
 - +.cdn.shinigami.gg
 - +.cdn.sussytoons.site
@@ -273,6 +267,8 @@ payload:
 - +.fayscans.net
 - +.fbsquadx.com
 - +.fenixproject.site
+- +.file-bato-0001.bato.to
+- +.file-bato-orig.bato.to
 - +.fireforce.fr
 - +.firescans.xyz
 - +.fl-ares.com
@@ -413,6 +409,7 @@ payload:
 - +.imgx.mghcdn.com
 - +.imhentai.xxx
 - +.imparatormanga.com
+- +.imperiodabritannia.net
 - +.imperiomanhua.com
 - +.imperioscans.com.br
 - +.indo18h.com
@@ -519,13 +516,9 @@ payload:
 - +.lermangaonline.com.br
 - +.lermangas.me
 - +.leryaoi.com
+- +.lhscan.net
 - +.lhtranslation.net
 - +.lianscans.com
-- +.libgen.bz
-- +.libgen.gl
-- +.libgen.la
-- +.libgen.li
-- +.libgen.vg
 - +.lichmangas.com
 - +.like-manga.net
 - +.likemanga.in
@@ -602,7 +595,6 @@ payload:
 - +.mangaaction.com
 - +.mangaatrend.net
 - +.mangaball.com
-- +.mangaball.net
 - +.mangabats.com
 - +.mangabob.com
 - +.mangabr.net
@@ -741,6 +733,8 @@ payload:
 - +.mangavyvy.net
 - +.mangaweebs.in
 - +.mangaworld.me
+- +.mangaworld.mx
+- +.mangaworldadult.net
 - +.mangaworldadult.org
 - +.mangawow.org
 - +.mangawt.com
@@ -828,6 +822,7 @@ payload:
 - +.medusascans.pro
 - +.menudo-fansub.com
 - +.meo.comick.pictures
+- +.merlintoon.com
 - +.meshmanga.com
 - +.mgeko.cc
 - +.mgeko.com
@@ -909,10 +904,8 @@ payload:
 - +.noonscan.net
 - +.noromax02.my.id
 - +.norterose.com.br
-- +.novelarchive.st
 - +.novelcrow.com
 - +.novelmic.com
-- +.novelping.com
 - +.novelstown.com
 - +.novelstreams.com
 - +.noxscans.com
@@ -997,6 +990,7 @@ payload:
 - +.radiantscans.com
 - +.ragnarokscan.com
 - +.ragnarokscanlation.org
+- +.ragnarscans.com
 - +.ragnascan.com
 - +.raikiscan.com
 - +.rainbowfairyscan.com
@@ -1039,6 +1033,7 @@ payload:
 - +.rizzfables.com
 - +.rocksmanga.com
 - +.rogmangas.com
+- +.rokaricomics.com
 - +.roliascan.com
 - +.roseveil.org
 - +.rsdleft.com
@@ -1051,7 +1046,6 @@ payload:
 - +.s15.weebdex.net
 - +.s2manga.io
 - +.s2read.com
-- +.s3proxy-alp2-covers.cdn-zlib.sk
 - +.sadscans.com
 - +.sakamotodays.fr
 - +.samuraiscan.com
@@ -1155,6 +1149,7 @@ payload:
 - +.templescanesp.net
 - +.templetoons.com
 - +.tenshi01.id
+- +.tenshimanga.com
 - +.tenshimangacdn4.efsaneler.can.re
 - +.territorioleal.com
 - +.thaimanga.net
@@ -1194,6 +1189,7 @@ payload:
 - +.trisalyanp.com
 - +.tritinia.org
 - +.trmangaoku.com
+- +.truyen.cloud
 - +.truyenhentai18.app
 - +.truyenhentaivn.club
 - +.truyenqqgo.com
@@ -1215,6 +1211,7 @@ payload:
 - +.umimanga.com
 - +.universohentai.com
 - +.utoon.net
+- +.uzaymanga.com
 - +.uzaymangacdn3.efsaneler.can.re
 - +.v.recipes
 - +.v1.hentailib.org
@@ -1334,10 +1331,14 @@ payload:
 - +.yurilab.top
 - +.yurimoonsub.blogspot.com
 - +.yurineko.site
-- +.z-lib.gd
-- +.z-lib.gl
-- +.z-library.ec
-- +.z-library.sk
+- +.z-img-01.mangapark.net
+- +.z-img-02.mangapark.net
+- +.z-img-03.mangapark.net
+- +.z-img-04.mangapark.net
+- +.z-img-05.mangapark.net
+- +.z-img-06.mangapark.net
+- +.z-img-09.mangapark.net
+- +.z-img-10.mangapark.net
 - +.z.ahen.me
 - +.zahard.xyz
 - +.zamanmanga.com

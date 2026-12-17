@@ -59,6 +59,7 @@ NAMED_DOMAIN_COLLECTION_RE = re.compile(
     r"(?P<values>(?:[^()]|\([^()]*\))*)\)",
     re.DOTALL,
 )
+DOMAIN_ARGUMENT_RE = re.compile(r"\bdomain\s*=(?!=)\s*")
 SOURCE_ARGUMENT_RE = re.compile(r"MangaParserSource\.\w+\s*,")
 STRING_AT_START_RE = re.compile(r'\s*"(?P<value>[^\"]+)"')
 COLLECTION_AT_START_RE = re.compile(r"\s*(?:arrayOf|listOf|setOf)\s*\(")
@@ -70,9 +71,10 @@ STRING_VARIABLE_RE = re.compile(
     r"(?::\s*[^\n=]+)?=\s*\"(?P<value>[^\"]+)\"",
 )
 HTTP_URL_LITERAL_RE = re.compile(
-    r'"(?P<value>https?://[a-z0-9][a-z0-9.-]*\.[a-z]{2,}(?:[/:?#][^\"]*)?)"',
+    r'"(?P<value>https?://[a-z0-9][a-z0-9.-]*\.[a-z]{2,}[^"]*)"',
     re.IGNORECASE,
 )
+REPLACEMENT_RE = re.compile(r'\.replace\s*\(\s*"[^"]*"\s*,\s*"(?P<value>[^"]+)"')
 
 # Public infrastructure belongs to unrelated applications too; do not route it all
 # through the manga proxy. Narrow source-owned subdomains remain eligible.
@@ -203,18 +205,59 @@ def named_domain_collections(text: str) -> Iterator[str]:
         yield from string_literals(match.group("values"))
 
 
-def template_constructor_domains(
+def named_domain_arguments(
     text: str,
     string_constants: dict[str, str],
     collection_constants: dict[str, list[str]],
 ) -> Iterator[str]:
-    """Extract a host passed immediately after a MangaParserSource enum value."""
-    for match in SOURCE_ARGUMENT_RE.finditer(text):
+    """Extract hosts passed as a named ``domain =`` constructor argument."""
+    for match in DOMAIN_ARGUMENT_RE.finditer(text):
         argument = text[match.end() :]
 
         literal = STRING_AT_START_RE.match(argument)
         if literal:
             yield literal.group("value")
+            continue
+
+        collection = COLLECTION_AT_START_RE.match(argument)
+        if collection:
+            values = parenthesized_content(argument, collection.end() - 1)
+            yield from string_literals(values)
+            continue
+
+        identifier = IDENTIFIER_AT_START_RE.match(argument)
+        if identifier:
+            yield from resolve_identifier(
+                identifier.group("name"),
+                string_constants,
+                collection_constants,
+            )
+
+
+def template_constructor_domains(
+    text: str,
+    string_constants: dict[str, str],
+    collection_constants: dict[str, list[str]],
+) -> Iterator[str]:
+    """Extract hosts passed immediately after a MangaParserSource enum value."""
+    for match in SOURCE_ARGUMENT_RE.finditer(text):
+        argument = text[match.end() :]
+
+        # Positional string literals: primary domain, then alternate domains.
+        consumed_string = False
+        while True:
+            literal = STRING_AT_START_RE.match(argument)
+            if not literal:
+                break
+            yield literal.group("value")
+            consumed_string = True
+            rest = argument[literal.end() :].lstrip()
+            if not rest.startswith(","):
+                break
+            argument = rest[1:]
+            if not STRING_AT_START_RE.match(argument):
+                break
+        if consumed_string:
             continue
 
         collection = COLLECTION_AT_START_RE.match(argument)
@@ -238,6 +281,12 @@ def is_functional_host_variable(name: str) -> bool:
     return any(fragment in lower_name for fragment in FUNCTIONAL_NAME_FRAGMENTS)
 
 
+def replaced_hosts(text: str) -> Iterator[str]:
+    """Extract hosts that parser URLs are rewritten to via ``replace(old, new)``."""
+    for match in REPLACEMENT_RE.finditer(text):
+        yield match.group("value")
+
+
 def functional_hosts(text: str) -> Iterator[str]:
     """Extract functional endpoints beyond the parser's primary site domain."""
     for match in STRING_VARIABLE_RE.finditer(text):
@@ -253,7 +302,7 @@ def normalize_host(value: str) -> str | None:
     candidate = candidate.split("/", 1)[0]
     candidate = candidate.split("?", 1)[0]
     candidate = candidate.split("#", 1)[0]
-    candidate = candidate.split(":", 1)[0].lower()
+    candidate = candidate.split(":", 1)[0].split("$", 1)[0].lower()
 
     if not candidate or " " in candidate:
         return None
@@ -291,9 +340,13 @@ def collect_domain_suffixes(sources: Iterable[Source]) -> list[str]:
         candidates.update(config_key_domains(text, string_constants, collection_constants))
         candidates.update(named_domain_collections(text))
         candidates.update(
+            named_domain_arguments(text, string_constants, collection_constants),
+        )
+        candidates.update(
             template_constructor_domains(text, string_constants, collection_constants),
         )
         candidates.update(functional_hosts(text))
+        candidates.update(replaced_hosts(text))
 
     normalized: set[str] = set()
     for candidate in candidates:

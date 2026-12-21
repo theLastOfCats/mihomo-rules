@@ -1,0 +1,46 @@
+name: Test
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out rule repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+        with:
+          enable-cache: true
+          python-version: "3.15"
+
+      - name: Download Mihomo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .tools
+          gh release download \
+            --repo MetaCubeX/mihomo \
+            --pattern 'mihomo-linux-amd64-compatible-*.gz' \
+            --dir .tools
+          gunzip -c .tools/mihomo-linux-amd64-compatible-*.gz > .tools/mihomo
+          chmod +x .tools/mihomo
+
+      - name: Run generator tests
+        env:
+          MIHOMO_BIN: ${{ github.workspace }}/.tools/mihomo
+        run: |
+          uv run \
+            --with "pyyaml>=6.0.5,<7" \
+            --with "tree-sitter>=0.27,<0.28" \
+            --with "tree-sitter-kotlin>=1.1,<2" \
+            python -m unittest discover -s tests -v

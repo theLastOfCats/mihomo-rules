@@ -3,5 +3,19 @@
   "extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
   "pep723": {
     "managerFilePatterns": ["/^generate_manga_yaml\\.py$/"]
-  }
+  },
+  "packageRules": [
+    {
+      "description": "Automerge non-major GitHub Actions updates (CI-gated by Test workflow)",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
+      "description": "Automerge non-major PEP 723 dependency updates (CI-gated by Test workflow)",
+      "matchManagers": ["pep723"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    }
+  ]
 }

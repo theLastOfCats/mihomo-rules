@@ -1,9 +1,9 @@
 #!/usr/bin/env -S uv run --script
 # /// script
-# requires-python = ">=3.10"
+# requires-python = ">=3.15"
 # dependencies = [
-#   "PyYAML>=6.0,<7",
-#   "tree-sitter>=0.22,<0.28",
+#   "PyYAML>=6.0.5,<7",
+#   "tree-sitter>=0.27,<0.28",
 #   "tree-sitter-kotlin>=1.1,<2",
 # ]
 # ///
